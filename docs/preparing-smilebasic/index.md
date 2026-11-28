@@ -69,6 +69,6 @@ Do not unplug the Pico or interact with the editor while it is typing.
 
 ::: warning
 
-Acquisition is timing-sensitive and can fail or crash a run. If it fails, close and reopen SmileBasic and retry. Restart the console if it cannot be closed normally.
+Acquisition is timing-sensitive and can fail or crash a run. You must restart the console after every attempt.
 
 :::
