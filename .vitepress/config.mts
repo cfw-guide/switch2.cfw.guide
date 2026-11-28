@@ -1,12 +1,16 @@
 import { defineConfig } from 'vitepress'
+import { fileURLToPath } from 'node:url'
 
 export default defineConfig({
   srcDir: 'docs',
+  vite: {
+    publicDir: fileURLToPath(new URL('../docs/public', import.meta.url))
+  },
+  ignoreDeadLinks: [
+    /^\/files\/.*\.(uf2|zip)$/
+  ],
   title: 'Switch 2 Guide',
   description: 'The complete guide to installing homebrew on your Nintendo Switch 2.',
-  ignoreDeadLinks: [
-    /^\/files\/.*\.uf2$/
-  ],
   themeConfig: {
     nav: [
       { text: 'FAQ', link: '/faq/' },
