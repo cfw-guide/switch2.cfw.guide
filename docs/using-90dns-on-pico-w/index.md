@@ -79,7 +79,6 @@ Do not continue if the 90DNS test page does not load. Recheck the Wi-Fi connecti
 1. Set **DNS Settings** to **Automatic**.
 1. Leave the IP address on automatic DHCP settings.
 1. Save the settings.
-1. Restart the console.
 
 The Pico responds to Nintendo connection tests, and it deliberately answers Nintendo DNS requests with non-routable addresses. The own-network mode does not provide internet access.
 
