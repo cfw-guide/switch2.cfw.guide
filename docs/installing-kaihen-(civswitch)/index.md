@@ -16,8 +16,7 @@ Before continuing, read the [brick risk information](https://github.com/s8n/CivS
 
 - Multiple people have reported that this exploit has caused their console to brick.
 - Never reboot or close Civilization VII while the payload is running.
-- If a log line begins with `STATE IS UNSAFE`, hard-reboot by holding the power button for 15 seconds.
-- If the log reports `STATE IS UNKNOWN`, a crash, or no result, assume the worst and hard-reboot before retrying.
+- If a log line begins with `STATE IS UNSAFE`, `STATE IS UNKNOWN`, a crash, or no result, hard-reboot by holding the power button for 15 seconds. **Never** attempt to close Civilization VII or reboot the console through the power menu in this state.
 - Use this only on firmware 23.0.1. The upstream project has only tested exFAT firmware; FAT32 should work but is less tested.
 
 :::
@@ -47,7 +46,7 @@ Keep this repository folder available and update it whenever the project is upda
 
 1. Insert the microSD card into your computer.
 1. Format the microSD card as FAT32 or exFAT, depending on your system update status.
-1. Download the latest `.zip` file from [CivSwitchFS-kaiHEN](https://github.com/s8n/CivSwitchFS-kaiHEN/releases/latest) 
+1. Download the latest `.zip` file from [kaiHEN](https://github.com/ouncebrew/kaihen/releases/latest) 
 
 Extract the ZIP contents onto the root of the microSD card and safely eject it. The card should contain:
 
@@ -80,7 +79,11 @@ Wait for the save setup to finish. It normally takes about one minute.
 
 ::: warning
 
-Do not close Civilization VII, start another application, or reboot the console during installation. If the console crashes or the installer hangs, follow the [brick risk instructions](https://github.com/s8n/CivSwitchFS-kaiHEN/blob/slop/BRICK_RISKS.md) before retrying.
+Do not close Civilization VII, start another application, or reboot the console during installation.
+
+If a log line begins with `STATE IS UNSAFE`, `STATE IS UNKNOWN`, a crash, or no result, hard-reboot by holding the power button for 15 seconds before retrying. **Do not** press any other buttons or reboot through the power menu during this process.
+
+If a log line begins with `STATE IS SAFE TO RESTART`, you may safely reboot the console and continue the installation afterwards.
 
 :::
 
