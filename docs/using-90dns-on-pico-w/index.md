@@ -80,7 +80,7 @@ Do not continue if the 90DNS test page does not load. Recheck the Wi-Fi connecti
 1. Leave the IP address on automatic DHCP settings.
 1. Save the settings.
 
-The Pico responds to Nintendo connection tests, and it deliberately answers Nintendo DNS requests with non-routable addresses. The own-network mode does not provide internet access.
+The Pico will emulate a response to Nintendo's connection test, while blocking all other requests to Nintendo. This mode deliberately does not provide internet access.
 
 To find the Switch 2 IP address, open the network settings and check the connected network's details. It will normally be between `192.168.90.10` and `192.168.90.41`.
 
