@@ -1,5 +1,6 @@
 ---
 title: Frequently Asked Questions
+description: "Frequently asked questions about using kaiHEN and homebrew on your Switch 2."
 prev: false
 next: false
 ---
