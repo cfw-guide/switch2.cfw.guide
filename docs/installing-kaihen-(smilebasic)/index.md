@@ -40,6 +40,13 @@ The microSD card does not need to contain the files from the kaiHEN release. The
 
 ## Start kaiHEN
 
+::: tip
+
+If you are using Windows, you must use a [WSL terminal](https://learn.microsoft.com/en-us/windows/wsl/install) to install kaiHEN.
+
+:::
+
+
 1. Insert the microSD card into the console if it is not already inserted.
 1. Restart the console.
 1. Open SmileBasic 4 and press "Make a Program"
