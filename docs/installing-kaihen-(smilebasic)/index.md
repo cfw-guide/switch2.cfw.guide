@@ -81,4 +81,10 @@ If you are using Windows, you must use a [WSL terminal](https://learn.microsoft.
     HEN PID ...
     ```
 
+::: tip
+
+If your console has "bricked" and no longer turns on after running kaiHEN, you may need to use recovery mode to restore it to a functional state. See [Restoring with Recovery Mode](/restoring-with-recovery-mode/) for detailed instructions.
+
+:::
+
 If the acquisition fails before HEN launches, keep the `runs` directory for diagnostics, close and reopen SmileBasic, and retry on the same console boot. Enter `REMOVE` only once per application process. Restart the console if the application or console cannot be closed normally.

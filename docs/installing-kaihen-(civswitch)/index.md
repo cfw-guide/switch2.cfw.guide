@@ -96,4 +96,10 @@ Once the installer succeeds, close Civilization VII normally. Every later start 
     - If it fails to run, reboot your console and try again.
 1. Close Civilization VII normally.
 
+::: tip
+
+If your console has "bricked" and no longer turns on after running kaiHEN, you may need to use recovery mode to restore it to a functional state. See [Restoring with Recovery Mode](/restoring-with-recovery-mode/) for detailed instructions.
+
+:::
+
 Now our homebrew environment should be installed, and you can start using kaiHEN to run homebrew applications on your Switch 2.
