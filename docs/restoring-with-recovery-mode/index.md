@@ -1,6 +1,8 @@
 ---
 title: Restoring with Recovery Mode
 description: Recovery mode can help restore your device to a usable state in the event something goes wrong.
+prev: false
+next: false
 ---
 
 # Restoring with Recovery Mode

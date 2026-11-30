@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue'
-import { useRoute } from 'vitepress'
+import { computed, nextTick, onMounted, ref, watch } from 'vue'
+import { useData, useRoute } from 'vitepress'
 import {
   branchPages,
   detectBranch,
@@ -10,6 +10,8 @@ import {
 } from '../branchRoutes'
 
 const route = useRoute()
+const { theme } = useData()
+const root = ref<HTMLElement | null>(null)
 const branch = ref<Branch | null>(null)
 
 const items = computed(() => {
@@ -26,18 +28,28 @@ function isActive(link: string) {
   return route.path === link || route.path.startsWith(link)
 }
 
+function moveAfterMarker() {
+  nextTick(() => {
+    if (!root.value) return
+
+    const marker = (theme.value as { branchSidebarAfter?: string }).branchSidebarAfter
+    if (!marker) return
+
+    const sidebarNav = root.value.closest('#VPSidebarNav')
+    if (!sidebarNav) return
+
+    const markerGroup = Array.from(sidebarNav.querySelectorAll(':scope > .group'))
+      .find((group) => group.textContent?.trim().startsWith(marker))
+
+    if (markerGroup) {
+      markerGroup.insertAdjacentElement('afterend', root.value)
+    }
+  })
+}
+
 watch(() => route.path, (path) => {
   const routeBranch = detectBranch(path)
   if (routeBranch) setBranch(routeBranch)
-  else if (
-    path.includes('/get-started/') ||
-    path.includes('/disconnecting-from-internet/') ||
-    path.includes('/checking-firmware-version/') ||
-    path.includes('/updating-to-23.0.1/') ||
-    path.includes('/choosing-your-entrypoint/')
-  ) {
-    branch.value = null
-  }
   else if (
     path.includes('/get-started/') ||
     path.includes('/disconnecting-from-internet/') ||
@@ -55,6 +67,8 @@ watch(() => route.path, (path) => {
   }
 })
 
+watch(branch, moveAfterMarker)
+
 onMounted(() => {
   if (route.path.includes('smilebasic')) setBranch('smilebasic')
   else if (route.path.includes('civswitch')) setBranch('civswitch')
@@ -67,14 +81,15 @@ onMounted(() => {
     branch.value = null
   }
   else {
-    const saved = readCookie()
+    const saved = readBranchCookie()
     if (saved) branch.value = saved
   }
+  moveAfterMarker()
 })
 </script>
 
 <template>
-  <div v-if="branch" class="branch-sidebar">
+  <div v-if="branch" ref="root" class="branch-sidebar">
     <div
       v-for="item in items"
       :key="item.link"
