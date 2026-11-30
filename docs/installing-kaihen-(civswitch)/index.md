@@ -1,5 +1,6 @@
 ---
 title: Installing kaiHEN (CivSwitch)
+description: "Install kaiHEN on your Switch 2 using the CivSwitch exploit."
 prev: false
 next: false
 ---

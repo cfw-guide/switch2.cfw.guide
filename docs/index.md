@@ -1,6 +1,7 @@
 ---
 layout: home
 title: "Switch 2 Guide"
+description: "The complete guide to homebrew on the Nintendo Switch 2."
 
 hero:
   name: "Switch 2 Guide"

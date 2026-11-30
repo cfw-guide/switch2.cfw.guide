@@ -1,5 +1,6 @@
 ---
 title: Choosing Your Entrypoint
+description: "Select the appropriate game to use as an entry point for homebrew on the Switch 2."
 next: false
 ---
 
@@ -35,6 +36,6 @@ Continue to <BranchLink branch="smilebasic" to="/preparing-smilebasic/">Preparin
 
 ## Other titles
 
-There are other titles that are compatible with other exploits as well, such as Seedsow Lullaby and Balatro. These games have different requirements and are not currently covered in this guide.
+There are other titles that can be used as entry points for homebrew, such as Seedsow Lullaby. These games require a modified save file, which can only be installed by using one of the entry points above. A guide will be added for these titles in the future, but for now there is no method provided.
 
 <small>_We accept contributions on GitHub!_</small>

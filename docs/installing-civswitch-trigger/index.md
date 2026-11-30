@@ -1,5 +1,6 @@
 ---
 title: "Installing the CivSwitch Trigger"
+description: "Install the CivSwitch trigger to automatically start the Remote JS Loader on your Switch 2."
 prev: false
 next: false
 ---

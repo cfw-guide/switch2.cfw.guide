@@ -1,5 +1,6 @@
 ---
 title: Preparing CivSwitch
+description: "Prepare your Switch 2 for the CivSwitch exploit using a Raspberry Pi Pico."
 prev: false
 next: false
 ---

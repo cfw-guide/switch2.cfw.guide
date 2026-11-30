@@ -1,5 +1,6 @@
 ---
 title: "Get Started"
+description: "Required reading before homebrewing your Switch 2."
 next: false
 sidebar: false
 ---

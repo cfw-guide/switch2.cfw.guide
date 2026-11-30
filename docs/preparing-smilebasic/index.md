@@ -1,5 +1,6 @@
 ---
 title: Preparing SmileBasic 4
+description: "Prepare your Switch 2 for the SmileBasic 4 exploit using a Raspberry Pi Pico."
 prev: false
 next: false
 ---

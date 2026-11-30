@@ -1,5 +1,6 @@
 ---
 title: "Disconnecting from Internet"
+description: "Keep your Switch 2 disconnected to avoid Nintendo's FunctionBlackList"
 ---
 
 # Disconnecting from Internet

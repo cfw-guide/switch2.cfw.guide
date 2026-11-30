@@ -1,5 +1,6 @@
 ---
 title: "Using 90DNS on the Raspberry Pi Pico W"
+description: "Set up 90DNS on a Raspberry Pi Pico W to create a private Wi-Fi network for your Switch 2."
 prev: false
 next: false
 ---

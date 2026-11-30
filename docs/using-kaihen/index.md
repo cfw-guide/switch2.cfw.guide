@@ -1,5 +1,6 @@
 ---
 title: Using kaiHEN
+description: "Learn how to use kaiHEN to launch homebrew applications on your Switch 2."
 prev: false
 next: false
 ---

@@ -1,5 +1,6 @@
 ---
 title: Installing kaiHEN (SmileBasic 4)
+description: "Install kaiHEN on your Switch 2 using the SmileBasic 4 exploit."
 prev: false
 next: false
 ---

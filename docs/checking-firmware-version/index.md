@@ -1,5 +1,6 @@
 ---
 title: "Checking Firmware Version"
+description: "Choose your pathway depending on your firmware version."
 next: false
 ---
 

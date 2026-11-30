@@ -1,5 +1,6 @@
 ---
 title: Updating to 23.0.1
+description: "How to update your Switch 2 to firmware version 23.0.1 using local match."
 ---
 
 # Updating to 23.0.1
