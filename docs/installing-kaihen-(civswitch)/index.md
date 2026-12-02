@@ -33,21 +33,15 @@ Before continuing, read the [brick risk information](https://github.com/s8n/CivS
     
 ## Prepare your computer
 
-Clone the `slop` branch, because the repository's active development branch is not `main`:
-
-```sh
-git clone --branch slop --single-branch https://github.com/s8n/CivSwitchFS-kaiHEN.git
-cd CivSwitchFS-kaiHEN
-npm install
-```
-
-Keep this repository folder available and update it whenever the project is updated.
+1. Download the [CivSwitchFS-kaiHEN](https://github.com/s8n/CivSwitchFS-kaiHEN/archive/refs/heads/slop.zip) project `.zip` file
+1. Extract the `.zip` file
+1. Open a terminal in the extracted folder and run `npm install`
 
 ## Prepare the microSD card
 
 1. Insert the microSD card into your computer.
 1. Format the microSD card as FAT32 or exFAT, depending on your system update status.
-1. Download the latest `.zip` file from [CivSwitchFS-kaiHEN](https://github.com/s8n/CivSwitchFS-kaiHEN/releases/latest) 
+1. Download the latest `.zip` release file from [CivSwitchFS-kaiHEN](https://github.com/s8n/CivSwitchFS-kaiHEN/releases/latest) 
 
 Extract the ZIP contents onto the root of the microSD card and safely eject it. The card should contain:
 
