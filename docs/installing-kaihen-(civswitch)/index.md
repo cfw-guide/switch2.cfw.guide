@@ -47,7 +47,7 @@ Keep this repository folder available and update it whenever the project is upda
 
 1. Insert the microSD card into your computer.
 1. Format the microSD card as FAT32 or exFAT, depending on your system update status.
-1. Download the latest `.zip` file from [kaiHEN](https://github.com/ouncebrew/kaihen/releases/latest) 
+1. Download the latest `.zip` file from [CivSwitchFS-kaiHEN](https://github.com/s8n/CivSwitchFS-kaiHEN/releases/latest) 
 
 Extract the ZIP contents onto the root of the microSD card and safely eject it. The card should contain:
 
